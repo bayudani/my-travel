@@ -1,0 +1,1 @@
+var e=`/assets/cappadocia-BAE-mpor.jpg`;export{e as t};
