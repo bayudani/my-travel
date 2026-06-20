@@ -4,7 +4,7 @@ import { T as Facebook, _ as Menu, g as MessageCircle, i as Twitter, n as X, t a
 import { t as footer_default } from "./footer-CVgYnep1.mjs";
 import { t as PillButton } from "./PillButton-DzSbExyV.mjs";
 import { t as Route$9 } from "./paket._slug-BGn31XE-.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-C3WAZ1fD.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-D5NSZ0jp.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 function Logo({ className = "" }) {
@@ -271,7 +271,15 @@ function Footer() {
 				children: [
 					"© ",
 					(/* @__PURE__ */ new Date()).getFullYear(),
-					" MyTravel. All rights reserved."
+					" MyTravel. All rights reserved. Created by",
+					" ",
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+						href: "https://byvictech.site",
+						target: "_blank",
+						rel: "noopener noreferrer",
+						className: "hover:text-gold transition-colors",
+						children: "byvictech.site"
+					})
 				]
 			})]
 		})
@@ -322,7 +330,7 @@ function CtaBanner() {
 		})
 	});
 }
-var styles_default = "/assets/styles-D1YLPkBD.css";
+var styles_default = "/assets/styles-GKYSdynz.css";
 var Route$8 = createRootRoute({
 	head: () => ({
 		meta: [

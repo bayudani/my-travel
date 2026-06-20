@@ -1,4 +1,4 @@
-//#region node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-DpAhsKIM.js
+//#region node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-DEADDLFg.js
 var tsrStartManifest = () => ({ routes: {
 	__root__: {
 		filePath: "D:/WEB PORTFOLIO/PROJECT PORTOFOLIO/mytravel/src/routes/__root.tsx",
@@ -13,7 +13,7 @@ var tsrStartManifest = () => ({ routes: {
 			"/testimoni"
 		],
 		preloads: [
-			"/assets/index-D521_OGS.js",
+			"/assets/index-DXNF1nmY.js",
 			"/assets/jsx-runtime-DGeXAQPT.js",
 			"/assets/link-eMR41nre.js",
 			"/assets/react-3W8R1pOO.js"
@@ -21,20 +21,20 @@ var tsrStartManifest = () => ({ routes: {
 		scripts: [{ attrs: {
 			type: "module",
 			async: !0,
-			src: "/assets/index-D521_OGS.js"
+			src: "/assets/index-DXNF1nmY.js"
 		} }]
 	},
 	"/": {
 		filePath: "D:/WEB PORTFOLIO/PROJECT PORTOFOLIO/mytravel/src/routes/index.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/routes-Cy4IcRKz.js",
-			"/assets/services-BhP3EJKr.js",
-			"/assets/faqs-DkBnd34g.js",
-			"/assets/testimonials-CrqJNDc_.js",
+			"/assets/routes-xiVGOdJd.js",
+			"/assets/services-COHc-OIl.js",
+			"/assets/faqs-DJLbMqD2.js",
+			"/assets/testimonials-C7CjyLSm.js",
 			"/assets/agent-BhfJ2_2p.js",
 			"/assets/cappadocia-COUCGA9t.js",
-			"/assets/GalleryGrid-D5SmZ9J8.js",
+			"/assets/GalleryGrid-BhtZynxb.js",
 			"/assets/SectionEyebrow-KH3CpAdD.js"
 		]
 	},
@@ -42,9 +42,9 @@ var tsrStartManifest = () => ({ routes: {
 		filePath: "D:/WEB PORTFOLIO/PROJECT PORTOFOLIO/mytravel/src/routes/faq.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/faq-DPpRgbId.js",
-			"/assets/mail-_7vE_R2i.js",
-			"/assets/faqs-DkBnd34g.js",
+			"/assets/faq-BvDrUVix.js",
+			"/assets/mail-Dw5AtOgR.js",
+			"/assets/faqs-DJLbMqD2.js",
 			"/assets/SectionEyebrow-KH3CpAdD.js"
 		]
 	},
@@ -52,8 +52,8 @@ var tsrStartManifest = () => ({ routes: {
 		filePath: "D:/WEB PORTFOLIO/PROJECT PORTOFOLIO/mytravel/src/routes/galeri.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/galeri-Cb_mYTgo.js",
-			"/assets/GalleryGrid-D5SmZ9J8.js",
+			"/assets/galeri-DWT5NKbC.js",
+			"/assets/GalleryGrid-BhtZynxb.js",
 			"/assets/SectionEyebrow-KH3CpAdD.js"
 		]
 	},
@@ -61,9 +61,9 @@ var tsrStartManifest = () => ({ routes: {
 		filePath: "D:/WEB PORTFOLIO/PROJECT PORTOFOLIO/mytravel/src/routes/kontak.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/kontak-CymueKkQ.js",
-			"/assets/map-pin-DZcEsbPd.js",
-			"/assets/mail-_7vE_R2i.js",
+			"/assets/kontak-ZMKbYWgK.js",
+			"/assets/map-pin-CDDa4r4Z.js",
+			"/assets/mail-Dw5AtOgR.js",
 			"/assets/SectionEyebrow-KH3CpAdD.js"
 		]
 	},
@@ -71,21 +71,21 @@ var tsrStartManifest = () => ({ routes: {
 		filePath: "D:/WEB PORTFOLIO/PROJECT PORTOFOLIO/mytravel/src/routes/layanan.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/layanan-DJKT1qRC.js",
-			"/assets/services-BhP3EJKr.js",
+			"/assets/layanan-CCNrMj3Z.js",
+			"/assets/services-COHc-OIl.js",
 			"/assets/SectionEyebrow-KH3CpAdD.js"
 		]
 	},
 	"/paket": {
 		filePath: "D:/WEB PORTFOLIO/PROJECT PORTOFOLIO/mytravel/src/routes/paket.tsx",
 		children: ["/paket/$slug"],
-		preloads: ["/assets/paket-BLQo9FuQ.js", "/assets/SectionEyebrow-KH3CpAdD.js"]
+		preloads: ["/assets/paket-kiA4dGqM.js", "/assets/SectionEyebrow-KH3CpAdD.js"]
 	},
 	"/tentang": {
 		filePath: "D:/WEB PORTFOLIO/PROJECT PORTOFOLIO/mytravel/src/routes/tentang.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/tentang-DX6LqD-A.js",
+			"/assets/tentang-afldeUrS.js",
 			"/assets/agent-BhfJ2_2p.js",
 			"/assets/cappadocia-COUCGA9t.js",
 			"/assets/SectionEyebrow-KH3CpAdD.js"
@@ -95,15 +95,15 @@ var tsrStartManifest = () => ({ routes: {
 		filePath: "D:/WEB PORTFOLIO/PROJECT PORTOFOLIO/mytravel/src/routes/testimoni.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/testimoni-3f0lF-M5.js",
-			"/assets/testimonials-CrqJNDc_.js",
+			"/assets/testimoni-Dq_vpe5Z.js",
+			"/assets/testimonials-C7CjyLSm.js",
 			"/assets/SectionEyebrow-KH3CpAdD.js"
 		]
 	},
 	"/paket/$slug": {
 		filePath: "D:/WEB PORTFOLIO/PROJECT PORTOFOLIO/mytravel/src/routes/paket.$slug.tsx",
 		children: void 0,
-		preloads: ["/assets/paket._slug-DoZ5t2tm.js", "/assets/map-pin-DZcEsbPd.js"]
+		preloads: ["/assets/paket._slug-D0_eLC-I.js", "/assets/map-pin-CDDa4r4Z.js"]
 	}
 } });
 //#endregion

@@ -74,7 +74,15 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-12 border-t border-border pt-8 text-center text-xs text-muted-foreground">
-          &copy; {new Date().getFullYear()} MyTravel. All rights reserved.
+          &copy; {new Date().getFullYear()} MyTravel. All rights reserved. Created by{" "}
+          <a
+            href="https://byvictech.site"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-gold transition-colors"
+          >
+            byvictech.site
+          </a>
         </div>
       </div>
     </footer>
